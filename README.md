@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PromptCraft AI Pro
 
 PromptCraft AI Pro is a Streamlit application for creating, improving, saving, and managing prompts. It uses the Gemini API for AI-assisted prompt generation and SQLite for local prompt storage and version history.
@@ -142,3 +143,7 @@ The database file should generally remain local and should not contain secrets.
 
 - Add unit tests for database and Gemini integration functions.
 - Add deployment instructions for Streamlit Community Cloud.
+=======
+# PromptCraft-AI-Pro
+PromptCraft AI Pro is an AI-powered prompt engineering platform built using Python, Streamlit, Gemini API, and SQLite. It helps users create, improve, test, evaluate, and manage AI prompts through an interactive interface.
+>>>>>>> 9c0b7b181566f84626f2dd1f475a17d299bf71e2
